@@ -1,5 +1,8 @@
-## Software Engineer Passionnate about AI 
 
+## Hey there 🐪💪
+I'm Abdelkader Software Engineer Based in Tunisia
+
+My main stack is Java , Typescript , tailwind , Javascript , Springboot
 <div align="center">
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Abdelkader-Kahloune.Abdelkader-Kahloune)
