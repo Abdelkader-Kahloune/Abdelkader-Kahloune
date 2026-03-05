@@ -1,4 +1,5 @@
 ## Hi there 👋
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Abdelkader-Kahloune.Abdelkader-Kahloune)
 
 <!--
 **Abdelkader-Kahloune/Abdelkader-Kahloune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
